@@ -1,0 +1,30 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+h1{
+    color: rgb(71, 59, 176);
+}
+body{
+    object-fit: cover;
+    background-attachment: fixed;
+    background-image: url(../images/pic4.jpg);
+    background-repeat:no-repeat;
+    color:rgb(192, 192, 197);
+    background-size: cover;
+}
+p{
+    font-size: 30px;
+}
+.demo{
+    font-size: 20px;
+}
+div#demo{
+    color: rgb(208, 255, 0);
+}
+.box{
+    font-size: 20px;
+}
+.bb{
+    text-align: center;
+}

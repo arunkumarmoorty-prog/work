@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .cloud{
+            position: relative;
+        }
+        .cloud{
+            background-color: aqua;
+            height: 1000px;
+
+            
+        }
+        .cloud img{
+            position: relative;
+            transform: rotatey(20deg);
+            animation: cloud 2s linear 2s infinite ;
+            top: -10;
+            
+        }
+        @keyframes cloud{
+        0%, 10%{
+            transform:translateY(40%);
+        }
+        10%, 20%, 30%, 40%{
+            left:500px
+        }
+           
+        }
+        
+
+</style>
+</head>
+
+<body>
+    <div class="cloud">
+        <img src="../images/6322.jpg" height="200px" width="200px">
+         <img src="../images/Clouds Blue Background Set.jpg" height="200px" width="200px">
+          <img src="../images/6322.jpg" height="200px" width="200px">
+    </div>
+    
+</body>
+</html>

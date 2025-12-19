@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+  <title>Document</title>
+</head>
+<style>
+  *{
+    margin: 0;
+    padding: 0;
+  
+    
+  }
+  a {
+    text-decoration: none;
+  }
+
+  .head {
+    position: relative;
+  }
+
+  .title {
+    position: absolute;
+    top: 100px;
+    left: 100px;
+
+    font-style: inherit;
+    z-index: 1;
+    font-size: 100px;
+
+  }
+
+  .container1 {
+    width: 100%;
+    overflow: hidden;
+
+  }
+
+  .same-class {
+    width: 100%;
+    height: 200px;
+    background-color: rgba(241, 233, 233, 0.686);
+    float: left;
+    padding: 10px;
+
+  }
+
+  .same-class .content {
+    height: 100%;
+    width: 60%;
+    display: inline;
+    float: right;
+  }
+
+  img {
+    height: 100%;
+    width: 30%;
+    object-fit: cover;
+    border-radius: 10px;
+    padding: 10px;
+  }
+
+  .learn {
+    text-decoration: none;
+    list-style-type: italic;
+    lighting-color: bisque;
+    list-style-position: inside;
+  }
+   .card-img-top{
+    object-fit: cover;
+    height: 150px;
+  }
+  .projects-section{
+    background: var(--secondary-color--);
+    text-align: center;
+}
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.project-card{
+    background: var(--secondary-color);
+    background-image: url(../images/ot.jpg);
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: left;
+    transition: transform 0.3s ease;
+    box-shadow: 1px 4px 6px rgba(0, 0, 0, 0.1);
+}
+.project-card:hover{
+    transform: translateY(-5px);
+    background-color:rgb(18, 16, 14);
+}
+.project-card img{
+    width: 100%;
+    height: 200px;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+.btn:hover{
+  background-color: rgb(94, 168, 79);
+}
+.footer{
+  background-color: black;
+  text-align: center;
+  color: rgb(90, 145, 127);
+  
+}
+.container5{
+  background-image: url(../images/img\ gpn.jpg);
+  width: 1200px;
+  background-repeat: no-repeat;
+  position: relative;
+  
+  
+}
+
+
+
+  
+</style>
+
+<body>
+  <div>
+
+    <nav class="navbar navbar-expand-lg bg-dark shadow-sm">
+
+      <div class="container">
+        <a class="navbar-brand fw-bold text-white" href="#"> <span class="text-danger">Ak&adhi INFRASTRUCTURE</span> PUBLIC
+          WORK
+          DEPARTMENT</a>
+        <div class="collapse navbar-collapse" id="navbar">
+          <ul class="navbar-nav ms-auto">
+
+            <li class="nav-item"><a href="#about us" class="me-3">about us</a></li>
+            <li class="nav-item"><a href="#projects" class="me-3">projects</a></li>
+            <li class="nav-item"><a href="#Client" class="me-3">Client</a></li>
+            <li class="nav-item"><a href="#joint us" class= "me-3">joint us</a></li>
+           </ul>
+
+        </div>
+      </div>
+    </nav>
+
+    <div id="demo" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- Indicators/dots -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="0" class="active"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="1"></button>
+        <button type="button" data-bs-target="#demo" data-bs-slide-to="2"></button>
+      </div>
+
+
+      <!-- The slideshow/carousel -->
+      <div class="carousel-inner">
+        <div class="head">
+          <div class="title">
+            <h1> about us</h1>
+            <p style="color:white; font-size: 20px; ">AK INFRASTRUCTURE DEVELOPERS,(AK)
+              was established in year 1999 and has since grown transforming as india's renowned and greatest
+              infrastructure construction corporation in the BOT arena.the company is dedicated mostly to the road and
+              highway industry.the organization's key competence is its expertise to build,operate,and
+              transfer(BOT)road
+              and highways project notable portiobns of golden quadrilateral and national roads.it builts india's
+              first(BOT)projects(the Thanebhivandi bypass)and has one of the country's greatest BOT assets (operation
+              and
+              under-construction projects).the company also maintains infrastructure resources to deal with leasing
+              agreements, ensuring long term viability among every stakeholder</p>
+
+          </div>
+
+
+
+          <div class="carousel-item active">
+            <div class="d-flex">
+              <img src="../images/imhhhh.jpg" alt="Los Angeles" class="d-block" style="width:100%" height="100%">
+
+            </div>
+          </div>
+
+
+          <div class="carousel-item">
+            <img src="../images/imhhh.jpg" alt="Chicago" class="d-block" style="width:100%" height="100%">
+          </div>
+          <div class="carousel-item">
+            <img src="../images/imhh.jpg" alt="New York" class="d-block" style="width:100%" height="100%">
+          </div>
+        </div>
+
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#demo" data-bs-slide="prev">
+          <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#demo" data-bs-slide="next">
+          <span class="carousel-control-next-icon"></span>
+        </button>
+      </div>
+
+
+    </div>
+
+    <div class="conatiner1" id="projects">
+      <h2>PROJECTS OF CONNECTING INDIA</h2>
+      <div class="same-class">
+        <img src="../images/imhhhh.jpg" alt="">
+        <div class="content">
+          <h3>jaipur mahua tollway private limited(JMTPL)</h3>
+          <p>jaipur mahua tollway private limited(JMTPL)operates the 109 km stretch on the jaipur agra national
+            highway 21
+            (erstwhile NH11) in the state of rajasthan under the build operater transfer (BOT) scheme</p>
+        
+
+        </div>
+      </div>
+      <div class="same-class">
+        <img src="../images/imhhh.jpg" alt="">
+        <div class="content">
+          <h3>MAHUA BHARATPUR EXPRESSWAYS.TDT(MBEL)</h3>
+          <p>mahua bharatpur expressways tdt (MBEL) operates the 57 km strech on the jaipur agra national highways
+            21(erstwhile NH 11)in the state of rajasthan under the build operate transfer (BOT)scheme, linking mahua
+            to
+            bharatpur </p>
+          
+
+        </div>
+      </div>
+      <div class="same-class">
+        <img src="../images/imhh.jpg" alt="">
+        <div class="content">
+          <h3>WESTERN UP TOLLWAY PRIVATED LIMITED(WUPTPL)</h3>
+          <p>western up tollway private limited (WUPTPL) operates the 78km
+            four lone operational toll roads on natinal highways 334(erstwhile NH54)connecting the two towns of meerut
+            and
+            muzaffarnagar in the northern part of india an a build operate transfer (BOT)basis
+          </p>
+          
+
+        </div>
+      </div>
+      <div class="same-class">
+        <img src="../images/urban-traffic-view.jpg" alt="">
+        <div class="content">
+          <h3>N.A.M EXPRESSWAY LTD. (NAMEL)</h3>
+          <p>nam expressway ltd (NAMEL)operates the 212km four-line road strech on state highways-2 between the state
+            of
+            anadhra pradesh and telangana connecting narketpally and medarametia</p>
+          
+        </div>
+      </div>
+    </div>
+     <section id="Client" class="section projects-section">
+            <div class="container">
+                <h2>clients</h2>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <img src="../images/clients.png"    alt="pic">
+                        <h3>client</h3>
+                        <p> our companys have trust able clients complete BOT projects major under taking company</p>
+                        <a href="#" class="btn">view projects</a>
+                    </div>
+                    <div class="project-card">
+                        <img src="../images/clients12.png" alt="project2">
+                        <h3>client</h3>
+                        <p>our company have trust able clients complete BOT projects major under taking company</p>
+                        <a href="#" class="btn">view project</a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        
+        
+        <section id="joint us" class="py-5">
+  <div class="container5 text-center">
+    <h2 class="fw-bold mb-3">Get in Touch</h2>
+    <p class="mb-4">We’re ready to support your next construction project.</p>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form class="shadow p-4 rounded bg-white">
+          <input class="form-control mb-3" type="text" placeholder="Full Name">
+          <input class="form-control mb-3" type="email" placeholder="Email Address">
+          <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+          <button class="btn btn-warning w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+<div class="footer"> 
+  <div class="conatiner3">
+    <p&copy>WELCOME ALL & TO OUR AK INFRASTRUCTURE DEVELOPERS SINCE 1999</p>
+
+  </div>
+
+</div>
+
+
+
+
+    
+
+  
+</body>
+
+</html>

@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+         }
+
+        .sidenav {
+            list-style-type: none;
+            background-color: rgb(68, 249, 249);
+            position: fixed;
+            margin: 0;
+            padding: 0;
+            overflow: auto;
+            height: 100%;
+            width: 25%;
+
+        }
+
+
+        li a {
+            font-size: 20px;
+            display: block;
+            color: rgb(183, 118, 21);
+            padding: 10px;
+            text-decoration: none;
+        }
+
+        li a:hover {
+          background-color: rgb(179, 84, 150);
+          color: aliceblue;
+        }
+
+        li a:active {
+            color: rgb(71, 38, 147);
+        }
+
+        li a:visited {
+            color: brown;
+        }
+
+        .box {
+            margin-left: 25%;
+            padding: 16px;
+            height: 1000px;
+        }
+
+        @media screen and (max-width:900px) {
+            .sidenav {
+                width: 100%;
+                height: auto;
+
+                position: relative;
+            }
+
+            .sidenav li a {
+                float: left;
+                padding: 20px;
+            }
+
+            .box {
+                margin-left: 0;
+            }
+        }
+
+        @media screen and (max-width:600px) {
+            .sidenav li a{
+                text-align: center;
+                float: none;
+            }
+
+        }
+    </style>
+
+</head>
+
+<body>
+    <ul class="sidenav">
+        <li><a href="home">home</a></li>
+        <li><a href="contact">contact</a></li>
+        <li><a href="address">address</a></li>
+        <li><a href="detail">detail</a></li>
+    </ul>
+    <div class="box">
+        <h1>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maxime, ducimus.</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Obcaecati rerum sapiente deserunt minus quam
+            laborum.</p>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ad accusamus enim libero eum pariatur voluptatem ea
+            nam labore. Maxime, illum?</p>
+    </div>
+    
+
+
+
+
+</body>
+
+</html>

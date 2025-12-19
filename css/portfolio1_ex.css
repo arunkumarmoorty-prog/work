@@ -1,0 +1,219 @@
+/*custom properties*/
+:root{
+    --primary-color:rgb(255, 255, 255) ;
+    --secondary-color: rgb(20, 2, 2);
+    --dark-color: #333 ;
+    --light-color:rgb(255, 255, 255) ;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+/*general styling-*/
+*{
+    box-sizing: border-box;
+    margin: 0%;
+    padding: 0%;
+
+}
+
+body{
+    font-family: var(--font-family);
+    line-height: 1.6;
+    background: var(--light-color);
+    color: var(--dark-color);
+
+}
+.container{
+    max-width: 1100px;
+    margin: auto;
+    overflow: hidden;
+    padding: 0 2rem;
+
+}
+a{
+    text-decoration: none;
+    color: var(--primary-color);
+
+}
+ul{
+    list-style: none;
+}
+li{
+    float: left;
+    margin: 0%;
+    padding: 10px;
+}
+.btn{
+    display: inline-block;
+    border-color: var(--primary-color);
+    color: var(--light-color);
+    padding: 0.8rem 1.5rem;
+    border-radius: 5px;
+    transition: background0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+.btn:hover{
+    background-color: #285e8e;
+
+}
+/*header & navbar*/
+.header{
+    background-color: var(--dark-color);
+    color: var(--light-color);
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 2rem;
+}
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--light-color);
+}
+.nav-links{
+    display: flex;
+    
+}
+.nav-links li{
+    margin-left: 2rem;
+    
+}
+.nav-links a{
+    color: var(--light-color);
+    transition: color 0.3s ease;
+    
+}
+.nav-links a:hover{
+    color:var(--primary-color);
+}
+/*sections*/
+.section{
+    padding: 4rem 0;
+    text-align: center;
+}
+.above-section{
+    background-color: var(--secondary-color);
+}
+
+.above-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem; 
+}
+.profile-image{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid var(--primary-color);
+}
+.above-text h1{
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.sociall-links a {
+    transition: transform 0.3s ease;
+    font-size: 1.5rem;
+    margin: 0 0.5rem;
+    color: grey;
+
+}
+.sociall-links a:hover{
+    transform: scale(1.2);
+    color: var(--primary-color);
+    
+    
+}
+.projects-section{
+    background: var(--light-color);
+}
+.project-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+    gap: 2rem;
+    margin-top: 2rem;
+}
+.project-card{
+    background: var(--secondary-color);
+    padding: 1rem;
+    border-radius: 8px;
+    text-align: left;
+    transition: transform 0.3s ease;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+.project-card:hover{
+    transform: translateY(-5px);
+}
+.project-card img{
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+.project-card h3{
+    margin-bottom: 0.5rem;
+}
+.contact-section{
+    background: var(--dark-color);
+    color: var(--light-color);
+}
+.contact-form{
+    display: flex;
+    flex-direction: column;
+    max-width: 500px;
+    margin: 1.5rem auto 0;
+    gap: 1rem;
+}
+.contact-form input,
+.contact-form textarea{
+    padding: 0.8rem;
+    border-radius: 5px;
+    border: 1px solid var(--dark-color);
+    background: var(--primary-color);
+    color: var(black);
+    gap: 11cm;
+}
+.contact-form input,
+.contact-form textarea{
+    padding: 0.8rem;
+    border-radius: 5px;
+    border:1px solid var(--light-color);
+    background: var(--light-color);
+    color: var(black);
+}
+.contact-form textarea{
+    resize: vertical;
+}
+/* footer */
+.footer{
+    background: var(--dark-color);
+    color: var(--light-color);
+    text-align: center;
+    padding: 1rem 0;
+    border-top: 1px solid var(black);
+}
+/* responsive design*/
+@media (max-width:768px){
+    .navbar{
+        flex-direction: column;
+
+    }
+    .nav-links{
+        margin-top:  1rem;
+    }
+    .nav-links li{
+        margin-top: 0.0.5rem;
+    }
+
+.about-content{
+    flex-direction: column;
+    text-align: center;
+}
+}

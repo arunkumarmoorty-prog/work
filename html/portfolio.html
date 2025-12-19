@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Highways Construction Ltd</title>
+
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<style>
+    /* HERO section background */
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1556761175-5973dc0f32e7") 
+                center/cover no-repeat;
+}
+
+/* Smooth navbar transition */
+.nav-link {
+    font-size: 1.1rem;
+    margin-left: 15px;
+}
+.nav-link:hover {
+    color: #ffc107 !important;
+}
+
+/* Card hover effect */
+.card {
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* Project card hover */
+.project-card img {
+    transition: transform .4s ease;
+}
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Footer */
+footer {
+    font-size: 0.9rem;
+}
+
+</style>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3 fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Highways<span class="text-warning">Construct</span></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO SECTION -->
+<header id="home" class="hero d-flex align-items-center">
+  <div class="container text-center text-white">
+    <h1 class="fw-bold display-4">Building Roads That Build the Future</h1>
+    <p class="lead">Specialists in Highway Development, Infrastructure & Civil Engineering</p>
+    <a href="#services" class="btn btn-warning btn-lg mt-3">Our Services</a>
+  </div>
+</header>
+
+<!-- SERVICES -->
+<section id="services" class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Our Expertise</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm">
+          <i class="fa-solid fa-road fa-3x text-warning mb-3"></i>
+          <h5>Highway Construction</h5>
+          <p>Modern roadways, expressways & durable infrastructure built to last.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm">
+          <i class="fa-solid fa-helmet-safety fa-3x text-warning mb-3"></i>
+          <h5>Civil Engineering</h5>
+          <p>Expert solutions for bridges, drainage, concrete works & earthworks.</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card p-4 shadow-sm">
+          <i class="fa-solid fa-truck-moving fa-3x text-warning mb-3"></i>
+          <h5>Heavy Machinery</h5>
+          <p>Top-tier equipment for excavation, paving, milling & maintenance.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Recent Projects</h2>
+
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="project-card">
+          <img src="https://picsum.photos/600/400?random=1" class="img-fluid rounded" alt="">
+          <h5 class="mt-3">Urban Expressway 2024</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="project-card">
+          <img src="https://picsum.photos/600/400?random=2" class="img-fluid rounded" alt="">
+          <h5 class="mt-3">Mountain Highway Upgrade</h5>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="project-card">
+          <img src="https://picsum.photos/600/400?random=3" class="img-fluid rounded" alt="">
+          <h5 class="mt-3">Coastal Road Expansion</h5>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-3">Get in Touch</h2>
+    <p class="mb-4">We’re ready to support your next construction project.</p>
+
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <form class="shadow p-4 rounded bg-white">
+          <input class="form-control mb-3" type="text" placeholder="Full Name">
+          <input class="form-control mb-3" type="email" placeholder="Email Address">
+          <textarea class="form-control mb-3" rows="4" placeholder="Your Message"></textarea>
+          <button class="btn btn-warning w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-dark text-center text-white py-3">
+  <p class="mb-0">&copy; 2025 Highways Construction Ltd — All Rights Reserved</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

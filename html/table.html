@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        table,th,td{
+            border: 2px solid red;
+
+        }
+        table{
+            border-collapse: collapse;
+          margin: auto;
+        }
+        td,th{
+            padding: 30px;
+            
+        }
+        th{
+            font-size: 30px;
+            color: blue;
+        }
+        td{
+            font-size: 25px;
+            color: rgb(23, 39, 39);
+            text-align: center;
+        }
+
+tr:nth-child(odd):hover{
+background-color: rgb(150, 163, 174);
+
+}
+    </style>
+</head>
+
+<body>
+    <table>
+        <tr>
+            <th>name</th>
+            <th>age</th>
+            <th>city</th>
+        </tr>
+        <tr>
+            <td>priya</td>
+            <td>23</td>
+            <td rowspan="4">tenkasi</td>
+        </tr>
+        <tr>
+            <td>jo</td>
+            <td>26</td>
+           
+        </tr>
+        <tr>
+            <td>jhansi</td>
+            <td>29</td>
+            
+        </tr>
+        <tr>
+            <td colspan="2">rani</td>
+        
+        </tr>
+    </table>
+</body>
+
+</html>
